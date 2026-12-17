@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://gh-proxy.org/https://raw.githubusercontent.com/jinzhe333/huashijie-share/main/huashijie-epg.xml"
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/jinzhe333/huashijie-share/main/huashijie-epg.xml"
 #EXTINF:-1 tvg-id="CCTV1" group-title="中国/China" tvg-logo="https://epg.112114.xyz/logo/CCTV1.png",CCTV1
 http://194.147.100.152/jsy/p3.php?id=X-iMtc-wV2VOZnwD7_tV4A&uid=l1.Ypqk36WgIyVCHTGfXuw1pYBFFdNmwebzPnYWnjeadJ2V5LyjUv8
 #EXTINF:-1 tvg-id="CCTV2" group-title="中国/China" tvg-logo="https://epg.112114.xyz/logo/CCTV2.png",CCTV2
